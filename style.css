@@ -1,0 +1,81 @@
+img{
+  width:400px;
+}
+h1{
+  color:#2E7D32;
+  font-size:45px;
+}
+#btn1{
+  color:#880E4F;
+  border:ridge;
+  border-color:#880E4F;
+}
+#btn2{
+  color:green;
+  border:ridge;
+  border-color:#4CAF50;
+}
+.l6{
+  color:#558B2F;
+  font-size:37px;
+}
+.p1{
+  font-size:23px;
+}
+#ss{
+  border:7px #880E4F double;
+}
+#p1{
+  font-size:25px;
+  font-family:cursive;
+  color:#004D40;
+}
+a{
+  color:purple;
+}
+h2{
+  color:#00796B;
+  font-size:29px;
+}
+#aa{
+  font-size:49px;
+  color:#004D40;
+}
+li{
+  font-size:24px;
+}
+#p{
+  font-size:30px;
+}
+#z{
+  width:300px;
+  border:7px #81C784 double;
+}
+#g1{
+  font-size:20px;
+}
+#bb{
+  color:#33691E;
+  font-size:40px;
+}
+#cc{
+  width:290px;
+}
+#dd{
+  width:290px;
+}
+.ee{
+  color:#E8F5E9;
+}
+#ff{
+  width:550px;
+}
+#gg{
+  width:250px;
+}
+.hh{
+  font-size:30px;
+  color:#2E7D32;
+  font-family:Segoe Script;
+}
+
